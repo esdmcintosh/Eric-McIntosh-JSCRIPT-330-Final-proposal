@@ -8,7 +8,7 @@ The **Middle-earth Explorer API** is a Lord of the Rings themed RESTful API desi
 
 The project is built around fandom and media discovery, giving users a centralized backend service to interact with Lord of the Rings data while also allowing personalized user-generated content such as favorites and reviews.
 
-The application will integrate with the external [The One API](https://the-one-api.dev/) to pull official LOTR data.
+The application will integrate with the external [The One API](https://the-one-api.dev/) to pull LOTR data.
 
 ---
 
